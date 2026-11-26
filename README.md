@@ -41,7 +41,6 @@ Explore a diverse range of Resorces ☟
 ▶ [Aonacollege](https://www.youtube.com/@ApnaCollegeOfficial)<br>
 ▶ [CoderCoder](https://www.youtube.com/@TheCoderCoder)<br>
 ▶ [Webdevsimplified](https://www.youtube.com/@WebDevSimplified)<br>
-▶ [Codedamn](https://www.youtube.com/@codedamn)<br>
 ▶ [thecodingeeks](https://www.youtube.com/channel/UCOew9K0-BxFKHHRyEMeoFxg)<br>
 ▶ [Derek Banas](https://www.youtube.com/user/derekbanas)<br>
 ▶ [ProgrammingKnowledge](https://www.youtube.com/channel/UCs6nmQViDpUw0nuIx9c_WvA)<br>
@@ -99,6 +98,7 @@ https://fullstackopen.com/en/part10
 https://devchallenges.io/
 
 http://codier.io/
+[Swavent Guides](https://swavent.com/en/guides) - Free Shopify, ecommerce, SEO and web development guides
 
 <br>
 
@@ -134,7 +134,6 @@ http://codier.io/
 🔖[codewars](https://www.codewars.com/)<br>
 🔖[leetcode](https://leetcode.com/)<br>
 🔖[hackerrank](https://www.hackerrank.com/)<br>
-🔖[topcoder](https://www.topcoder.com/community/practice)<br>
 🔖[exercism](https://exercism.org/)<br>
 🔖[coderbyte](https://coderbyte.com/)<br>
 🔖[codingame](https://www.codingame.com/)<br>
@@ -206,7 +205,6 @@ Websites For Web Development Cheat Sheets<br>
 
 ## HTML & CSS snippets ##
 
-⚪ [codepad.co](https://codepad.co/snippets?sortBy=popular&filterTime=all&languages%5B%5D=180&languages%5B%5D=188&languages%5B%5D=223)<br>
 ⚪ [snipplr.com [CSS]](https://snipplr.com/popular?language=css)<br>
 ⚪ [snipplr.com [HTML]](https://snipplr.com/popular?language=html)<br>
 ⚪ [codepen.io](https://codepen.io/search/pens?q=html)<br>
